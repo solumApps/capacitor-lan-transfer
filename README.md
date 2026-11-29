@@ -91,7 +91,7 @@ but the **UDP broadcast fallback and manual IP connect still work**.
 
 Make sure to apply these changes to the root build.gradle file of the android folder:
 
-- ` buildscript { ext { kotlin_version = '1.9.24'} } `
+- ` buildscript { ext { kotlin_version = '2.2.20'} } `
 - ` buildscript { dependencies { classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version" } } `
 
 No runtime prompt is needed for basic LAN TCP.
